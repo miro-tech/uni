@@ -2,7 +2,7 @@ name: Update Uni VPN VLESS Gist
 
 on:
   schedule:
-    - cron: "0 0,6,12,18 * * *"
+    - cron: "4 * * 1 1"
   workflow_dispatch:
 
 permissions:
